@@ -1,0 +1,6 @@
+{
+  "name": "Peter's Web Portfolio",
+  "description": "A Spider-Man themed portfolio showcasing web development projects and wall-climbing skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
